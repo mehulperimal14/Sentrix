@@ -85,8 +85,9 @@ export function PublicShell({ wide }: { wide?: boolean }) {
   return (
     <div className="flex min-h-dvh flex-col bg-chalk">
       <TestBanner session={data} />
-      <header className="mx-auto flex w-full max-w-5xl items-center px-4 py-3 md:px-6">
+      <header className="mx-auto flex w-full max-w-5xl flex-wrap items-baseline gap-x-2.5 gap-y-0.5 px-4 py-3 md:px-6">
         <Wordmark className="text-graphite" />
+        <span className="text-[13.5px] font-semibold text-slate">Next-Gen Smart Home Defense System</span>
       </header>
       <main className={cn('mx-auto w-full flex-1 px-4 pb-12', wide ? 'max-w-3xl' : 'max-w-md')}>
         <Outlet />

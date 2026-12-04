@@ -12,12 +12,12 @@ STUDENTS = [
     ("Harshit Mishra", "102319039"),
     ("Mehul Perimal", "102315144"),
 ]
-TITLE = "SENTRIX: Intelligent Multimodal Edge Threat Intelligence and Physical Security System"
+TITLE = "SENTRIX: Next-Gen Smart Home Defense System"
 DIGITS = "zero one two three four five six seven eight nine".split()
 
 
 def title_speech_team():
-    return ("Sentrix: intelligent multimodal edge threat intelligence and physical security system. "
+    return ("Sentrix: Next-Gen Smart Home Defense System. "
             "A capstone project by Kartik Garg, Akshay Ranveer, Prashant Gagneja, Harshit Mishra and Mehul Perimal, "
             "Thapar Institute of Engineering and Technology, guided by Doctor Ashutosh Mishra.")
 
@@ -25,7 +25,7 @@ def title_speech_team():
 def title_speech(name, roll):
     g = [roll[:3], roll[3:6], roll[6:]]
     spoken_roll = ", ".join(" ".join(("oh" if c == "0" else DIGITS[int(c)]) for c in part) for part in g)
-    return (f"Sentrix: intelligent multimodal edge threat intelligence and physical security system. "
+    return (f"Sentrix: Next-Gen Smart Home Defense System. "
             f"Presented by {name}, roll number {spoken_roll}. Thapar Institute of Engineering and Technology.")
 
 
