@@ -2,7 +2,7 @@
 
 One video for the team, 7 min 59 s. 0:00-0:20 is the title card (the five students and their roll numbers, the project, its title, the university), shown from the first frame. The narrator is Kokoro's 'Michael' voice; the team's roles are in Kartik Garg's own voice.
 
-**0:00 · Title** — Sentrix: intelligent multimodal edge threat intelligence and physical security system. A capstone project by Kartik Garg, Akshay Ranveer, Prashant Gagneja, Harshit Mishra and Mehul Perimal, Thapar Institute of Engineering and Technology, guided by Doctor Ashutosh Mishra.
+**0:00 · Title** — Sentrix: Next-Gen Smart Home Defense System. A capstone project by Kartik Garg, Akshay Ranveer, Prashant Gagneja, Harshit Mishra and Mehul Perimal, Thapar Institute of Engineering and Technology, guided by Doctor Ashutosh Mishra.
 
 **0:20 · problem**  
 Home alarms raise far more false alarms than real ones: police studies put them at 94 to 98 percent. And cloud cameras send private video out of the home.

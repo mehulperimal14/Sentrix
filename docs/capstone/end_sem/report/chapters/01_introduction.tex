@@ -241,15 +241,16 @@ EU AI Act, 2024/1689 \cite{eu2024aiact} & Risk classes for AI, incl. biometric i
 \end{tabularx}
 \end{table}
 
+\clearpage
 \section{Objectives}
 \label{sec:objectives}
 The following objectives were approved by the mentor and the evaluation panel at the proposal stage and reviewed at the mid-semester evaluation:
 \begin{enumerate}[label=\textbf{O\arabic*.}]
-\item \textbf{Multimodal AI pipeline.} Develop and train a real-time deep-learning pipeline that detects weapons and fire, classifies violent altercations and identifies acoustic threats.
-\item \textbf{Fusion into a Threat Confidence Index.} Formulate a fusion model that combines the modality outputs into a continuous TCI from 0 to 1 mapped to five escalation levels.
-\item \textbf{Tamper-evident evidence.} Engineer an evidence module that encrypts captures with AES-256-GCM and records SHA-256 digests.
-\item \textbf{Physical edge unit.} Build an edge hardware unit within a student budget with camera and microphone input, board telemetry and GPIO-driven status LEDs.
-\item \textbf{Command console and alerting.} Build a web dashboard with live video, the threat gauge, the incident log and an emergency dispatch workflow.
+\item Train a real-time deep-learning pipeline to detect weapons and fire, classify fights and identify acoustic threats.
+\item Fuse the modality outputs into a 0-to-1 TCI mapped to five escalation levels.
+\item Encrypt captures with AES-256-GCM and record SHA-256 digests.
+\item Build a low-budget hardware unit with camera and microphone input, board telemetry and GPIO status LEDs.
+\item Build a web dashboard with live video, a threat gauge, an incident log and an emergency dispatch workflow.
 \end{enumerate}
 Section~\ref{sec:validation} validates each objective against what was built and measured, including the places where the approach changed after the mid-semester review (for example, the learned fusion model of O2 was replaced by transparent evidence rules because it was fitted to synthetic labels).
 

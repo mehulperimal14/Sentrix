@@ -28,7 +28,7 @@ length = seconds(VID / "SENTRIX_CPG299_Video.mp4")
 pages = len(pymupdf.open(END / "SENTRIX_CPG299_EndSem_Report.pdf"))
 slides = len(pymupdf.open(END / "deck" / "SENTRIX_CPG299_Deck.pdf"))
 
-README = f"""SENTRIX - Capstone Project CPG-299 - end-semester submission
+README = f"""SENTRIX - Capstone Project CPG 2026-299 - end-semester submission
 Thapar Institute of Engineering and Technology, CSED - Mentor: Dr. Ashutosh Mishra
 Team: Kartik Garg (102303478), Akshay Ranveer (102303453), Prashant Gagneja (102353011),
       Harshit Mishra (102319039), Mehul Perimal (102315144)

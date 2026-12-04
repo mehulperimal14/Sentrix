@@ -1,6 +1,6 @@
-# End-semester report (CPG-299, December 2026)
+# End-semester report (CPG 2026-299, December 2026)
 
-`SENTRIX_CPG299_EndSem_Report.pdf` is the compiled report (125 pages, A4).
+`SENTRIX_CPG299_EndSem_Report.pdf` is the compiled report (127 pages, A4; the last three are the SDG and WP mapping printed from the Capstone Portal).
 It was last updated on 21 Nov 2026:
 - the demonstration unit as built and in use: Raspberry Pi 5 with the Active
   Cooler, Camera Module 3 on the printed tilting mount, a USB microphone, three
@@ -117,7 +117,7 @@ The verification notes:
 `poster/SENTRIX_CPG299_Poster.pdf` is the poster: one A3 landscape page (420 x
 297 mm), made to the department's poster guidelines:
 - a banner centred on the sheet with the full title, the five names, the
-  mentor, the department and institute in full, and CPG No. 299;
+  mentor, the department and institute in full, and CPG No. 2026-299;
 - five numbered panels, read left to right: the problem; goals → outcomes,
   with what we learned; how it works; the unit as built; results;
 - four numbered figures, each cited in the text: the flow from camera to SOS

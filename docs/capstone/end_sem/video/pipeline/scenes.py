@@ -68,11 +68,11 @@ def title(students, dur):
                    f"<span style='font-size:26px;color:var(--slate)'>{esc(r)}</span></div>" for n, r in students)
     return f"""
 <div style="position:absolute;left:120px;top:100px;right:120px">
- <div {anim('fade', 0.0)}><span class="chip"><span class="dot"></span>Capstone Project CPG-299 · End-semester evaluation</span></div>
+ <div {anim('fade', 0.0)}><span class="chip"><span class="dot"></span>Capstone Project CPG 2026-299 · End-semester evaluation</span></div>
  <div class="disp a blurIn" style="--d:.1s;font-size:176px;font-weight:760;font-stretch:125%;letter-spacing:.07em;line-height:1;margin-top:32px;
    background:linear-gradient(180deg,#ffffff 30%,#9fe8c8);-webkit-background-clip:text;color:transparent">SENTRIX</div>
  <div class="disp a rise" style="--d:.35s;font-size:42px;font-weight:600;line-height:1.2;max-width:1150px;margin-top:22px;color:#cfe9dd">
-   Intelligent Multimodal Edge Threat Intelligence and Physical Security System</div>
+   Next-Gen Smart Home Defense System</div>
  <div class="a grow" style="--d:.55s;height:2px;width:900px;margin:36px 0 30px;background:linear-gradient(90deg,var(--neem),transparent)"></div>
  <div class="a rise" style="--d:.7s;display:grid;grid-template-columns:760px 1fr;gap:110px;align-items:start">
   <div><div class="muted" style="font-size:20px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:8px">Presented by</div>{rows}</div>
@@ -527,7 +527,7 @@ def close(T, dur, lines, o):
  <div class="a grow" style="--d:{t0 + 0.9:.2f}s;height:2px;width:700px;margin:50px auto 40px;background:linear-gradient(90deg,transparent,var(--neem),transparent)"></div>
  <div class="a fade" style="--d:{t0 + 1.3:.2f}s;font-size:28px;font-weight:600;line-height:1.6">Kartik Garg · Akshay Ranveer · Prashant Gagneja · Harshit Mishra · Mehul Perimal</div>
  <div class="a fade" style="--d:{t0 + 1.8:.2f}s;font-size:24px;color:var(--slate);margin-top:10px;line-height:1.6">
-  Mentor: Dr. Ashutosh Mishra · Capstone Project CPG-299 · Thapar Institute of Engineering and Technology, Patiala<br>
+  Mentor: Dr. Ashutosh Mishra · Capstone Project CPG 2026-299 · Thapar Institute of Engineering and Technology, Patiala<br>
   <span class="mono" style="color:var(--neem)">github.com/mehulperimal14/Sentrix</span></div>
 </div>
 <div class='blackout' style='animation:fade .9s ease {dur - 0.9:.2f}s both'></div>{caps(lines, T)}"""
